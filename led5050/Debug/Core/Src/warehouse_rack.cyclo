@@ -1,0 +1,10 @@
+../Core/Src/warehouse_rack.c:13:17:popcount16	2
+../Core/Src/warehouse_rack.c:22:25:get_default_color_for_cell	2
+../Core/Src/warehouse_rack.c:42:6:Rack_Init	4
+../Core/Src/warehouse_rack.c:59:6:Rack_ConfigureLevel	5
+../Core/Src/warehouse_rack.c:78:6:Rack_HighlightCells	7
+../Core/Src/warehouse_rack.c:101:6:Rack_SetCellOccupied	5
+../Core/Src/warehouse_rack.c:122:6:Rack_GetCellStatus	6
+../Core/Src/warehouse_rack.c:135:6:Rack_ClearHighlights	7
+../Core/Src/warehouse_rack.c:155:6:Rack_UpdateLEDs	5
+../Core/Src/warehouse_rack.c:169:10:Rack_GetTotalSegments	3

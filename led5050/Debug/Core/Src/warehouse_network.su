@@ -1,0 +1,7 @@
+../Core/Src/warehouse_network.c:30:17:popcount16	24	static
+../Core/Src/warehouse_network.c:43:6:Network_Init	16	static
+../Core/Src/warehouse_network.c:64:6:Network_SetHighlightCallback	16	static
+../Core/Src/warehouse_network.c:68:6:Network_SetConnectionCallback	16	static
+../Core/Src/warehouse_network.c:72:6:Network_SendStatus	16	static
+../Core/Src/warehouse_network.c:80:6:Network_Process	4	static
+../Core/Src/warehouse_network.c:85:6:Network_IsConnected	4	static
