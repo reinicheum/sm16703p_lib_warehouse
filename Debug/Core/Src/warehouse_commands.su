@@ -1,0 +1,7 @@
+../Core/Src/warehouse_commands.c:16:17:popcount16	24	static
+../Core/Src/warehouse_commands.c:25:6:Commands_Init	16	static
+../Core/Src/warehouse_commands.c:33:10:Commands_Process	40	static
+../Core/Src/warehouse_commands.c:86:13:Commands_GetVersion	4	static
+../Core/Src/warehouse_commands.c:90:6:Commands_TestMode	16	static
+../Core/Src/warehouse_commands.c:99:6:Commands_IsTestMode	4	static
+../Core/Src/warehouse_commands.c:103:6:Commands_TestModeUpdate	24	static
