@@ -5,7 +5,7 @@
 ../Core/Src/sm16703p.c:86:13:dma_full_cplt	16	static
 ../Core/Src/sm16703p.c:102:6:SM16703P_Init	32	static
 ../Core/Src/sm16703p.c:137:6:SM16703P_Deinit	16	static
-../Core/Src/sm16703p.c:143:6:SM16703P_Update	792	static
+../Core/Src/sm16703p.c:143:6:SM16703P_Update	1560	static
 ../Core/Src/sm16703p.c:163:6:SM16703P_SetBrightness	16	static
 ../Core/Src/sm16703p.c:169:6:SM16703P_SetSegmentRGB	16	static
 ../Core/Src/sm16703p.c:178:6:SM16703P_SetSegmentColor	32	static
